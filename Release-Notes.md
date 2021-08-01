@@ -1,3 +1,12 @@
+# Release 0.0.4
+*Not yet release*
+
+## Features
+- (Change) An empty-sequence is now represented in the application/json cell output as an empty array: `[]` previously `null` was used
+
+## Bug Fixes
+- Evaluation of an XPath cell that returned an array with a single `null` array-item would never complete. This has now been fixed.
+
 # Release 0.0.3
 *31 July 2021*
 
