@@ -1,5 +1,14 @@
+# Release 0.0.5
+*Not yet released*
+
+## Features
+- Improved XPath language problem-reporting (from 0.3.6 XSLT/XPath extension)
+
+## Bug fixes
+- Initial `.xbook` notebook file was closed automatically to workaround upstream late-loading of built-in renderers bug
+
 # Release 0.0.4
-*Not yet release*
+*1 August 2021*
 
 ## Features
 - (Change) An empty-sequence is now represented in the application/json cell output as an empty array: `[]` previously `null` was used
