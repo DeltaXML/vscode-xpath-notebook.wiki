@@ -1,8 +1,9 @@
 # Release 0.0.5
-*Not yet released*
+*10 August 2021*
 
 ## Features
 - Improved XPath language problem-reporting (from 0.3.6 XSLT/XPath extension)
+- New command: `New XPath Notebook` creates an untitled notebook and opens it
 
 ## Bug fixes
 - Initial `.xbook` notebook file was closed automatically to workaround upstream late-loading of built-in renderers bug
