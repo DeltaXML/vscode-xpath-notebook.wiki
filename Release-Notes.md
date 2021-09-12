@@ -1,3 +1,9 @@
+# Release 0.0.6
+*Not yet release*
+
+## Features
+- Auto-completion for node=names in XPath locations now uses the context from XPath notebook variables
+
 # Release 0.0.5
 *10 August 2021*
 
