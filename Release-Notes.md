@@ -1,3 +1,9 @@
+# Release 0.0.7
+*16 January 2021*
+
+# Bug fix:
+[Issue #8](https://github.com/DeltaXML/vscode-xpath-notebook/issues/8) Error occurred when executing cell if user-name included space or non-ascii characters. This issue has now been fixed. 
+
 # Release 0.0.6
 *12 September 2021*
 
