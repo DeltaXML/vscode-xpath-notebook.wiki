@@ -1,3 +1,9 @@
+# Release 0.0.8
+*6 March 2022*
+
+# Bug fix
+VSCode 1.65 update removed built-in renderer support for the application/json mimetype. Notebook now uses the text/x-json mimetype - that has built-in support.
+
 # Release 0.0.7
 *16 January 2021*
 
