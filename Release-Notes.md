@@ -1,13 +1,13 @@
 # Release 0.0.8
 *6 March 2022*
 
-# Bug fix
+## Bug fix
 VSCode 1.65 update removed built-in renderer support for the application/json mimetype. Notebook now uses the text/x-json mimetype - that has built-in support.
 
 # Release 0.0.7
 *16 January 2021*
 
-# Bug fix:
+## Bug fix:
 [Issue #8](https://github.com/DeltaXML/vscode-xpath-notebook/issues/8) Error occurred when executing cell if user-name included space or non-ascii characters. This issue has now been fixed. 
 
 # Release 0.0.6
