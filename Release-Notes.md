@@ -1,3 +1,11 @@
+# Release 0.0.9
+*27 August 2022*
+
+## Feature
+- Locations of XPath nodes shown in the HTML output cell representation are now highlighted and can be clicked on to navigate to the associated XML in the source document. 
+
+*This provides a workaround for a current restriction where XPath node navigation in the JSON output cell is not working as advertised*
+
 # Release 0.0.8
 *6 March 2022*
 
