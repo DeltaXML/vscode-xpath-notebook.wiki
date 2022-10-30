@@ -1,3 +1,9 @@
+# Release 0.1.0
+*30 October 2022*
+
+## Bug fix
+- When XPath result was a single node, the HTML table presentation did not add an HTML command link from the node xpath to the XML source - now fixed
+
 # Release 0.0.9
 *27 August 2022*
 
